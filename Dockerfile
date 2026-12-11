@@ -38,7 +38,8 @@ RUN \
     tk \
     tk-dev \
     xz-dev \
-    zlib-dev && \
+    zlib-dev \
+    zstd-dev && \
   echo "**** compile python ****" && \
   IMAGE_ALPINE_VER=$(cat /etc/os-release | grep PRETTY_NAME | sed 's|.*Linux v||' | sed 's|"||' | sed 's|\.||') && \
   HA_ALPINE_VER=$(echo "${OS_PYTHON_VERSION}" | sed -E 's|alpine([0-9]+)-.*|\1|') && \
